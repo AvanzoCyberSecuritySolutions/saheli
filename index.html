@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saheli Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .gradient-background {
+      background-image: linear-gradient(228deg, #edf000 0%, #7cda24 72%) !important;
+      /* Adjust based on exact green shades */
+    }
+
+    .text-shadow-custom {
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      /* For the main text if needed */
+    }
+
+    .curved-upper-section {
+      position: relative;
+      padding-bottom: 5rem;
+      /* Add padding to accommodate the curve's height */
+      overflow: hidden;
+      /* This hides any part of the curve that extends outside the container */
+      background: white;
+      z-index: 1;
+      /* Ensures the content is on top of the curve */
+    }
+
+    .curved-upper-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(228deg, #edf000 0%, #7cda24 72%);
+      border-bottom-left-radius: 100% 100px;
+      border-bottom-right-radius: 100% 100px;
+      z-index: -1;
+      /* Puts the curve behind the main content */
+    }
+
+      .feature-title {
+  font-family: 'Poppins', Helvetica, Arial, Lucida, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #486066 !important;
+  line-height: 1.3em;
+  text-align: center;
+}
+    
+  </style>
+</head>
+
+<body class="font-sans">
+
+
+  <!-- Header Section -->
+  <section class="relative curved-upper-section p-0">
+
+
+    <!-- Navbar / Header -->
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+
+      <!-- Logo -->
+      <!-- Logo -->
+      <img src="images/logo.png" class="h-12 sm:h-16 md:h-20" alt="Saheli Logo">
+
+
+      <!-- Menu -->
+      <div class="md:hidden">
+        <!-- Hamburger Button -->
+        <button id="hamburger-btn" class="focus:outline-none">
+          <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 text-black font-medium">
+        <li><a href="index.html" class="hover:underline" style="color: #E02B20;">Home</a></li>
+        <li><a href="about.html" class="hover:underline" style="color: #7CDA24;">About Us</a></li>
+      </ul>
+
+    </div>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <ul id="mobile-menu" class="hidden flex-col space-y-4 text-center text-black font-medium md:hidden">
+      <li><a href="index.html" class="hover:underline" style="color: #E02B20;">Home</a></li>
+      <li><a href="about.html" class="hover:underline" style="color: #7CDA24;">About Us</a></li>
+    </ul>
+
+    <!-- Text + Image Section -->
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center pt-4 md:pt-8">
+
+      <!-- Left Text -->
+      <div class="flex-1 text-left md:text-left text-center md:text-left -ml-0 md:-ml-0 md:ml-0">
+        <h1 class="text-black text-4xl md:text-5xl lg:text-6xl font-bold"
+          style="font-family: 'ABeeZee', Helvetica, Arial, Lucida, sans-serif; line-height: 1.2em; margin: 0;">
+          SOCIAL & HUMAN
+        </h1>
+        <h2 class="text-[#333] text-xl md:text-2xl lg:text-2xl font-bold"
+          style="font-family: 'ABeeZee', Helvetica, Arial, Lucida, sans-serif; line-height: 1.2em; margin: 0;">
+          ENDEAVOUR FOR LIVELIHOOD INTERVENTION
+        </h2>
+      </div>
+
+
+      <!-- Right Image -->
+      <div class="flex justify-end md:w-5/12 mt-6 md:mt-0 pr-6 md:pr-16">
+        <img src="images/yoga-01.png" alt="Yoga Figure" class="w-60 md:w-80 lg:w-96 xl:w-[400px] h-auto">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Hamburger Script -->
+  <script>
+    const btn = document.getElementById('hamburger-btn');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+
+
+
+
+  <section class="px-6 md:px-20 py-12 flex flex-col md:flex-row items-start gap-10">
+
+    <!-- Left Content -->
+    <div class="md:w-1/2 flex flex-col space-y-6">
+
+      <p class="uppercase tracking-widest text-gray-400 text-sm">About Us</p>
+
+      <h2 class="text-3xl md:text-4xl font-bold text-green-500 leading-snug">
+        High Quality & Professional <br> Medical care
+      </h2>
+
+      <p class="text-gray-600 leading-relaxed text-justify pl-2 md:pl-0">
+        Saheli provides compassionate care for families and individuals, tailored to various needs including geriatric,
+        hospital, and postnatal support. Our team ensures warmth and competence at every life stage, prioritizing
+        clients’ comfort and well-being.
+      </p>
+
+      <p class="text-gray-600 leading-relaxed text-justify pl-2 md:pl-0">
+        Saheli empowers women as primary caregivers, offering essential services like home nursing, hospital care,
+        geriatric care, maternity assistance, maid services, and cleaning. Our focus on women’s employment and
+        empowerment ensures excellent care and promotes social and economic advancement. Families trust Saheli for
+        top-notch care, contributing to a better future for women and communities.
+      </p>
+
+      <!-- Button at bottom-right -->
+      <div class="flex justify-end">
+        <a href="about.html">
+          <button
+            class="px-6 py-3 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-full shadow-md transition">
+            ABOUT US
+          </button>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Right Illustration (bigger image) -->
+    <div class="md:w-1/2 flex justify-end">
+      <img src="images/yoga-02.png" alt="Illustration" class="w-96 md:w-[500px] lg:w-[600px] h-auto">
+    </div>
+
+  </section>
+
+
+
+  <section class=" scroll-mt-24 px-6 md:px-16 py-16 text-center" id="services">
+
+    <!-- Heading -->
+    <h2 class="text-2xl md:text-3xl font-bold text-green-500 mb-12 uppercase">
+      We Assure You the Best
+    </h2>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 justify-center">
+
+      <!-- Card 1 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-03.png" alt="Geriatric Care" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">Geriatric care</h3>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-04.png" alt="Hospital Care" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">Hospital care</h3>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-05-1.png" alt="Post-natal Care" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">
+          Post-natal care <br> for both mother and child
+        </h3>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-04.png" alt="Home Nursing" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">Home nursing</h3>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-04.png" alt="Home Maid" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">Home maid</h3>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white shadow-md rounded-xl p-6 flex flex-col items-center hover:shadow-lg transition">
+        <img src="images/yoga-04.png" alt="Cleaning" class="w-12 h-12 mb-4">
+        <h3 class="feature-title">Part time cleaning</h3>
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="mt-10">
+      <a class="px-8 py-3 border border-green-500 text-green-500 font-semibold rounded-full hover:bg-green-500 hover:text-white transition"
+        href="index.html">
+        VIEW ALL
+      </a>
+
+    </div>
+
+  </section>
+
+<section class="px-6 md:px-16 py-16 text-center">
+
+  <!-- Subtitle -->
+  <p class="uppercase tracking-widest text-gray-400 text-sm mb-2">Features</p>
+
+  <!-- Heading -->
+  <h2 class="text-2xl md:text-3xl font-bold text-green-500 mb-12 uppercase">
+    Saheli Recruit Women For
+  </h2>
+
+  <!-- layout: left | center | right -->
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 items-center gap-8">
+
+    <!-- Left Column -->
+    <div class="flex flex-col items-center space-y-12">
+      <div class="text-center">
+        <img src="images/yoga-09.png" alt="Geriatric care" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Geriatric care</h3>
+      </div>
+
+      <div class="text-center">
+        <img src="images/yoga-12.png" alt="Post-natal care" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Post-natal care for both <br> mother and child</h3>
+      </div>
+
+      <div class="text-center">
+        <img src="images/yoga-13.png" alt="Home maid" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Home maid</h3>
+      </div>
+    </div>
+
+    <!-- Center Illustration -->
+    <div class="flex justify-center items-center">
+      <img src="images/yoga-07.png" alt="Illustration" class="w-44 md:w-30 lg:w-60">
+    </div>
+
+    <!-- Right Column -->
+    <div class="flex flex-col items-center space-y-12">
+      <div class="text-center">
+        <img src="images/yoga-11.png" alt="Hospital care" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Hospital care</h3>
+      </div>
+
+      <div class="text-center">
+        <img src="images/yoga-08.png" alt="Home nursing" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Home nursing</h3>
+      </div>
+
+      <div class="text-center">
+        <img src="images/yoga-10.png" alt="Part time cleaning" class="w-20 h-20 mx-auto mb-2">
+        <h3 class="feature-title">Part time cleaning</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section class="scroll-mt-16 bg-black text-white px-6 md:px-16 py-16" id="contact">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <!-- Contact Info -->
+      <div>
+        <h2 class="text-green-500 text-2xl font-bold uppercase mb-6">Contact Us</h2>
+        <p class="mb-2">Pevumkandy House</p>
+        <p class="mb-2">Cheyaur (PO)</p>
+        <p class="mb-2">Near Vrindavan Colony</p>
+        <p class="mb-2">Kozhikode – 673 017</p>
+        <p class="mt-6 font-bold">
+          CONTACT : <span class="text-green-500">+91 70124 21001</span>
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div>
+        <h2 class="text-green-500 text-2xl font-bold uppercase mb-6">Contact Form</h2>
+        <form class="space-y-4">
+          <!-- First Row -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Name"
+              class="w-full px-4 py-3 rounded-md bg-gray-100 text-black focus:outline-none focus:ring-2 focus:ring-green-500">
+            <input type="text" placeholder="Contact number"
+              class="w-full px-4 py-3 rounded-md bg-gray-100 text-black focus:outline-none focus:ring-2 focus:ring-green-500">
+          </div>
+          <!-- Second Row -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Address (Optional)"
+              class="w-full px-4 py-3 rounded-md bg-gray-100 text-black focus:outline-none focus:ring-2 focus:ring-green-500">
+            <input type="email" placeholder="Email (Optional)"
+              class="w-full px-4 py-3 rounded-md bg-gray-100 text-black focus:outline-none focus:ring-2 focus:ring-green-500">
+          </div>
+          <!-- Message -->
+          <textarea rows="4" placeholder="Message"
+            class="w-full px-4 py-3 rounded-md bg-gray-100 text-black focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+          <!-- Submit Button -->
+          <div class="flex justify-end">
+            <button type="submit"
+              class="px-6 py-3 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-md transition">
+              Submit
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+</body>
+
+</html>
